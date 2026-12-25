@@ -1,0 +1,156 @@
+  1 | (blank)                | unspecified_sa | Antibacterial activity against Staphylococcus aureus
+  8 | (blank)                | susceptible    | Antibacterial activity against Staphylococcus aureus Oxford.
+  6 | (blank)                | unspecified_sa | Antibacterial activity against Staphylococcus aureus assessed as inhibition of bacterial growth measured after 24 hrs
+ 53 | (blank)                | unspecified_sa | Antibacterial activity against Staphylococcus aureus incubated for 18 hrs by agar dilution method
+  1 | (blank)                | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus by CLSI M100-S17 method
+ 52 | (blank)                | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus incubated for 18 hrs by agar dilution method
+  1 | (blank)                | susceptible    | Antibacterial activity against methicillin-susceptible Staphylococcus aureus by CLSI M100-S17 method
+  3 | (blank)                | mrsa_resistant | Antibacterial activity against quinolone-resistant Staphylococcus aureus
+  1 | (blank)                | mrsa_resistant | Antimicrobial activity against 2-phenoxyphenol/methicillin-resistant Staphylococcus aureus after 18 to 20 hrs by liquid microdilution method
+  1 | (blank)                | unspecified_sa | Antimicrobial activity against Staphylococcus aureus assessed as complete inhibition of growth after 24 hrs by broth microdilution method
+  1 | (blank)                | unspecified_sa | Antimicrobial activity against Staphylococcus aureus by liquid microdilution assay
+  6 | (blank)                | unspecified_sa | Antimicrobial activity against Staphylococcus aureus measured after 24 hrs by CLSI protocol based microdilution method
+  1 | (blank)                | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus
+  1 | (blank)                | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus by agar dilution CLSI method
+  1 | (blank)                | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus using tryptone soy broth
+  1 | (blank)                | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus using tryptone soy broth in presence of bovine serum albumin
+  1 | (blank)                | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus using tryptone soy broth in presence of oleic acid
+  1 | (blank)                | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus using tryptone soy broth in presence of tween-80
+  1 | (blank)                | susceptible    | Antimicrobial activity against methicillin-sensitive Staphylococcus aureus
+  1 | (blank)                | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus by agar dilution CLSI method
+ 11 | (blank)                | unspecified_sa | Minimum concentration required for inhibition of Staphylococcus aureus was determined.
+  1 | (blank)                | unspecified_sa | Minimum concentration required for the inhibition of Staphylococcus aureus was determined.
+ 13 | 29213                  | susceptible    | Antibacterial activity against Staphylococcus aureus 29213 by microdilution method
+ 13 | 43300                  | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus 43300 by microdilution method
+  1 | 481                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 481 after single-step resistance selection by agar dilution CLSI method
+  1 | 481                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-negative community-acquired methicillin-resistant Staphylococcus aureus 481 after 14 passag
+  1 | 481                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-negative community-acquired methicillin-resistant Staphylococcus aureus 481 after 14 passag
+  1 | 481                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-negative community-acquired methicillin-resistant Staphylococcus aureus 481 after 14 passag
+  1 | 481                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-negative community-acquired methicillin-resistant Staphylococcus aureus 481 after 16 passag
+  1 | 481                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-negative community-acquired methicillin-resistant Staphylococcus aureus 481 after 37 passag
+  1 | 481                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-negative community-acquired methicillin-resistant Staphylococcus aureus 481 after 50 passag
+  1 | 481                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-negative community-acquired methicillin-resistant Staphylococcus aureus 481 by agar dilutio
+  1 | 490                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 490 after single-step resistance selection by agar dilution CLSI method
+  1 | 490                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-positive community-acquired methicillin-resistant Staphylococcus aureus 490 after 14 passag
+  1 | 490                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-positive community-acquired methicillin-resistant Staphylococcus aureus 490 after 17 passag
+  1 | 490                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-positive community-acquired methicillin-resistant Staphylococcus aureus 490 after 17 passag
+  1 | 490                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-positive community-acquired methicillin-resistant Staphylococcus aureus 490 after 22 passag
+  1 | 490                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-positive community-acquired methicillin-resistant Staphylococcus aureus 490 after 23 passag
+  1 | 490                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-positive community-acquired methicillin-resistant Staphylococcus aureus 490 after 50 passag
+  1 | 490                    | mrsa_resistant | Antimicrobial activity against panton-valentine leukocidin-positive community-acquired methicillin-resistant Staphylococcus aureus 490 by agar dilutio
+  1 | 504                    | unspecified_sa | Antimicrobial activity against community-acquired vancomycin-intermediate Staphylococcus aureus 504 by agar dilution CLSI method
+  1 | 504                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant vancomycin-intermediate Staphylococcus aureus 504 after single-step resistance selection by agar 
+  1 | 504                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 504 after 14 passages by multi-step resistance selection technique
+  1 | 504                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 504 after 14 passages with CG400549 measured after 10 times antibiotic-fr
+  1 | 504                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 504 after 16 passages with quinupristin-dalfopristin measured after 10 ti
+  1 | 504                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 504 after 22 passages with Linezolid measured after 10 times antibiotic-f
+  1 | 504                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 504 after 50 passages with daptomycin measured after 10 times antibiotic-
+  1 | 504                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 504 after 50 passages with vancomycin measured after 10 times antibiotic-
+  1 | 509                    | mrsa_resistant | Antimicrobial activity against methicillin and vancomycin-resistant Staphylococcus aureus 509 after single-step resistance selection by agar dilution 
+  1 | 509 Michigan           | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 509 Michigan after 14 passages by multi-step resistance selection technique
+  1 | 509 Michigan           | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 509 Michigan after 14 passages with CG400549 measured after 10 antibiotic-fr
+  1 | 509 Michigan           | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 509 Michigan after 18 passages with quinupristin-dalfopristin measured after
+  1 | 509 Michigan           | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 509 Michigan after 20 passages with daptomycin measured after 10 antibiotic-
+  1 | 509 Michigan           | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 509 Michigan after 28 passages with Linezolid measured after 10 antibiotic-f
+  1 | 509 Michigan           | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 509 Michigan by agar dilution CLSI method
+  1 | 510                    | mrsa_resistant | Antimicrobial activity against methicillin and vancomycin-resistant Staphylococcus aureus 510 after single-step resistance selection by agar dilution 
+  1 | 510                    | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 510 Hershey after 14 passages by multi-step resistance selection technique
+  1 | 510                    | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 510 Hershey after 14 passages with CG400549 measured after 10 antibiotic-fre
+  1 | 510                    | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 510 Hershey after 14 passages with quinupristin-dalfopristin measured after 
+  1 | 510                    | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 510 Hershey after 18 passages with daptomycin measured after 10 antibiotic-f
+  1 | 510                    | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 510 Hershey after 50 passages with Linezolid measured after 10 antibiotic-fr
+  1 | 510                    | mrsa_resistant | Antimicrobial activity against vancomycin-resistant Staphylococcus aureus 510 Hershey by agar dilution CLSI method
+  1 | 525                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 525 after 14 passages by multi-step resistance selection technique
+  1 | 525                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 525 after 14 passages with CG400549 measured after 10 antibiotic-free subcu
+  1 | 525                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 525 after 16 passages with quinupristin-dalfopristin measured after 10 anti
+  1 | 525                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 525 after 20 passages with daptomycin measured after 10 antibiotic-free sub
+  1 | 525                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 525 after 50 passages with Linezolid measured after 10 antibiotic-free subc
+  1 | 525                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 525 after 50 passages with vancomycin measured after 10 antibiotic-free sub
+  1 | 525                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 525 after single-step resistance selection by agar dilution CLSI method
+  1 | 525                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 525 by agar dilution CLSI method
+  1 | 540                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 540 after 14 passages by multi-step resistance selection technique
+  1 | 540                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 540 after 14 passages with CG400549 measured after 10 antibiotic-free sub
+  1 | 540                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 540 after 16 passages with quinupristin-dalfopristin measured after 10 an
+  1 | 540                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 540 after 24 passages with daptomycin measured after 10 antibiotic-free s
+  1 | 540                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 540 after 36 passages with Linezolid measured after 10 antibiotic-free su
+  1 | 540                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 540 after 50 passages with vancomycin measured after 10 antibiotic-free s
+  1 | 540                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 540 after single-step resistance selection by agar dilution CLSI method
+  1 | 540                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 540 by agar dilution CLSI method
+  1 | 543                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 543 after 14 passages by multi-step resistance selection technique
+  1 | 543                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 543 after 14 passages with CG400549 measured after 10 antibiotic-free sub
+  1 | 543                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 543 after 15 passages with Linezolid measured after 10 antibiotic-free su
+  1 | 543                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 543 after 17 passages with daptomycin measured after 10 antibiotic-free s
+  1 | 543                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 543 after 18 passages with quinupristin-dalfopristin measured after 10 an
+  1 | 543                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 543 after 50 passages with vancomycin measured after 10 antibiotic-free s
+  1 | 543                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 543 after single-step resistance selection by agar dilution CLSI method
+  1 | 543                    | susceptible    | Antimicrobial activity against methicillin-susceptible Staphylococcus aureus 543 by agar dilution CLSI method
+  1 | 547                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 547 after 14 passages by multi-step resistance selection technique
+  1 | 547                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 547 after 14 passages with CG400549 measured after 10 antibiotic-free subcu
+  1 | 547                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 547 after 21 passages with daptomycin measured after 10 antibiotic-free sub
+  1 | 547                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 547 after 21 passages with quinupristin-dalfopristin measured after 10 anti
+  1 | 547                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 547 after 48 passages with Linezolid measured after 10 antibiotic-free subc
+  1 | 547                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 547 after 50 passages with vancomycin measured after 10 antibiotic-free sub
+  1 | 547                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 547 after single-step resistance selection by agar dilution CLSI method
+  1 | 547                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus 547 by agar dilution CLSI method
+  1 | 555                    | mrsa_resistant | Antimicrobial activity against methicillin-resistant vancomycin-intermediate Staphylococcus aureus 555 after single-step resistance selection by agar 
+  1 | 555                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 555 Hershey after 14 passages by multi-step resistance selection techniqu
+  1 | 555                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 555 Hershey after 14 passages with CG400549 measured after 10 antibiotic-
+  1 | 555                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 555 Hershey after 20 passages with quinupristin-dalfopristin measured aft
+  1 | 555                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 555 Hershey after 50 passages with Linezolid measured after 10 antibiotic
+  1 | 555                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 555 Hershey after 50 passages with daptomycin measured after 10 antibioti
+  1 | 555                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 555 Hershey after 50 passages with vancomycin measured after 10 antibioti
+  1 | 555                    | unspecified_sa | Antimicrobial activity against vancomycin-intermediate Staphylococcus aureus 555 Hershey by agar dilution CLSI method
+  2 | 934335                 | mrsa_resistant | Antibacterial activity against triclosan-resistant Staphylococcus aureus 934335 by microdilution method
+  1 | ATCC 25923             | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 25923 after 18 hrs
+  1 | ATCC 25923             | susceptible    | Antimicrobial activity against methicillin-sensitive Staphylococcus aureus ATCC 25923 measured after 48 hrs
+  1 | ATCC 29213             | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 29213
+  1 | ATCC 29213             | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 29213 after 18 hrs
+  1 | ATCC 29213             | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 29213 assessed as bacterial growth inhibition incubated for 24 hrs by broth dilution method
+ 25 | ATCC 29213             | susceptible    | Antibacterial activity against methicillin-sensitive Staphylococcus aureus ATCC 29213 after 16 to 20 hrs by broth microdilution method
+  1 | ATCC 29213             | susceptible    | Antimicrobial activity against Staphylococcus aureus ATCC 29213
+  1 | ATCC 29213             | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus ATCC 29213 measured after 48 hrs
+ 25 | ATCC 33591             | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus ATCC 33591 after 16 to 20 hrs by broth microdilution method
+  1 | ATCC 33592             | mrsa_resistant | Antibacterial activity against Methicillin-resistant Staphylococcus aureus ATCC 33592 assessed as bacterial growth inhibition measured after 24 hrs by
+  2 | ATCC 4330              | mrsa_resistant | Antibacterial activity against Methicillin-sensitive Staphylococcus aureus ATCC 4330 assessed as reduction in bacterial growth
+  2 | ATCC 4330              | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus ATCC 4330 assessed as reduction in bacterial growth
+  4 | ATCC 43300             | mrsa_resistant | Antibacterial activity against Staphylococcus aureus MRSA ATCC 43300 (CO-ADD:GP_020); MIC in CAMBH media, using NBS plates, by OD(600)
+  1 | ATCC 6538              | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 6538 after 18 hrs
+  1 | ATCC 6538              | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 6538 after 24 hrs by NCCLS method
+  1 | ATCC 6538P             | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 6538P after 18 hrs
+  1 | ATCC 9144              | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 9144 after 18 hrs
+ 31 | ATCC25923              | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus ATCC25923 measured after 24 hrs by CLSI protocol based microdilution method
+  1 | ATCC29213              | susceptible    | Antibacterial activity against Staphylococcus aureus ATCC 29213 by CLSI M100-S17 method
+ 31 | ATCC29213              | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus ATCC29213 measured after 24 hrs by CLSI protocol based microdilution method
+  1 | ATCC33591              | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus ATCC33591 assessed as reduction in lipid content measured after 4 hrs by mi
+ 31 | ATCC33591              | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus ATCC33591 measured after 24 hrs by CLSI protocol based microdilution method
+ 31 | ATCC43300              | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus ATCC43300 measured after 24 hrs by CLSI protocol based microdilution method
+  2 | CCARM 3167             | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus CCARM 3167
+  1 | CCARM 3505             | mrsa_resistant | Antibacterial activity against quinolone-resistant Staphylococcus aureus CCARM 3505
+  1 | CCARM3167              | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus CCARM3167 assessed as inhibition of cell growth by broth microdilution meth
+ 13 | CIP54.146              | unspecified_sa | Antibacterial activity against Staphylococcus aureus CIP54.146 after 18 hrs by broth microdilution method
+  2 | N315                   | mrsa_resistant | Antibacterial activity against Methicillin-resistant Staphylococcus aureus N315 assessed as reduction in bacterial growth
+  1 | N315                   | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus clinical isolate N315 by liquid microdilution method
+  1 | N315                   | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus N315 after 18 to 20 hrs by liquid microdilution method
+  1 | NCTC 13758             | unspecified_sa | Antibacterial activity against Staphylococcus aureus NCTC 13758 after 18 hrs
+ 31 | NRS271                 | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus NRS271 measured after 24 hrs by CLSI protocol based microdilution method
+  1 | NRS382                 | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus NRS382
+  1 | NRS384                 | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus NRS384
+  1 | NRS385                 | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus NRS385
+ 22 | Newman                 | susceptible    | Antibacterial activity against Staphylococcus aureus Newman by microbroth dilution method
+  1 | OCC 104                | unspecified_sa | Antibacterial activity against Staphylococcus aureus OCC 104 after 18 hrs
+  1 | OCC 106                | unspecified_sa | Antibacterial activity against Staphylococcus aureus OCC 106 after 18 hrs
+  1 | OM481                  | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus OM481 by two-fold liquid microdilution method
+  1 | OM481                  | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus OM481 clinical isolate after 18 to 20 hrs by liquid microdilution method
+  1 | OM584                  | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus OM584 by two-fold liquid microdilution method
+  2 | RN4220                 | susceptible    | Antibacterial activity against Staphylococcus aureus RN4220
+ 22 | RN4220                 | susceptible    | Antibacterial activity against Staphylococcus aureus RN4220 by microbroth dilution method
+ 22 | RN4220                 | susceptible    | Antibacterial activity against Staphylococcus aureus RN4220 over-expressing FabI by microbroth dilution method
+  1 | RN4220                 | susceptible    | Antimicrobial activity against Staphylococcus aureus RN4220 assessed as inhibition of cell growth by broth microdilution method
+  3 | RN4220                 | susceptible    | Antimicrobial activity against Staphylococcus aureus RN4220 harbouring pCM-sfgfp measured after 24 hrs by CLSI protocol based microdilution method
+  3 | RN4220                 | susceptible    | Antimicrobial activity against Staphylococcus aureus RN4220 harbouring pCM-sfgfp::fabi (promoter fabi) measured after 24 hrs by CLSI protocol based mi
+  3 | RN4220                 | susceptible    | Antimicrobial activity against Staphylococcus aureus RN4220 harbouring pCM-sfgfp::fabi (promoter-sarA) measured after 24 hrs by CLSI protocol based mi
+  3 | RN4220                 | susceptible    | Antimicrobial activity against wild type Staphylococcus aureus RN4220 measured after 24 hrs by CLSI protocol based microdilution method
+ 22 | Rosenbach ATCC 43300   | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus subsp. aureus Rosenbach ATCC 43300 by microbroth dilution method
+ 31 | USA300                 | mrsa_resistant | Antimicrobial activity against methicillin-resistant Staphylococcus aureus USA300 measured after 24 hrs by CLSI protocol based microdilution method
+  1 | clinical isolate OM481 | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus clinical isolate OM481 by liquid microdilution method
+  1 | clinical isolate OM584 | mrsa_resistant | Antibacterial activity against methicillin-resistant Staphylococcus aureus clinical isolate OM584 by liquid microdilution method

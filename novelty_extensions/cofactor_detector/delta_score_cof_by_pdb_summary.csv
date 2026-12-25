@@ -1,0 +1,8 @@
+pdb_id,spearman_delta_vs_dRminus,median_delta_overlap,median_delta_no_overlap,n_overlap_lt2A_Rminus,n_overlap_lt2A_Rplus,n_rank_inflation,median_delta
+4D44,-0.1283,0.627,-1.733,187,2,17,0.578
+4ALK,-0.1283,0.802,-1.957,186,3,26,0.781
+4CV1,-0.2583,-0.172,-0.968,176,2,7,-0.191
+6YUR,-0.1725,0.653,,189,2,11,0.653
+4ALI,-0.1075,0.698,,189,3,14,0.698
+4CV0,-0.1402,-0.141,-0.592,188,2,1,-0.142
+all,-0.1908,0.249,-1.012,1115,14,76,0.23

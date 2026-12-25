@@ -1,0 +1,182 @@
+             target           predictor  positives    n  BEDROC20  null_mean  null_lo  null_hi  empirical_p
+10             pMIC             C_Ridge         94  134    0.8171     0.7003   0.4553   0.9116       0.1753
+13             pMIC        C_ExtraTrees         94  134    0.8995     0.7003   0.4553   0.9116       0.0367
+15             pMIC             D_Ridge         94  134    0.8013     0.7003   0.4553   0.9116       0.2142
+18             pMIC        D_ExtraTrees         94  134    0.8700     0.7003   0.4553   0.9116       0.0721
+30  delta_pActivity             C_Ridge        103  134    0.8765     0.7664   0.5306   0.9526       0.1668
+33  delta_pActivity        C_ExtraTrees        103  134    0.9579     0.7664   0.5306   0.9526       0.0195
+35  delta_pActivity             D_Ridge        103  134    0.9756     0.7664   0.5306   0.9526       0.0058
+38  delta_pActivity        D_ExtraTrees        103  134    0.8965     0.7664   0.5306   0.9526       0.1188
+40             pMIC            raw_4CV0         94  134    0.8075     0.7003   0.4553   0.9116       0.1976
+41             pMIC            raw_4ALI         94  134    0.9742     0.7003   0.4553   0.9116       0.0006
+42             pMIC  harmonic_consensus         94  134    0.9134     0.7003   0.4553   0.9116       0.0237
+done S0_original_archived_oof 134
+done S1_refit_original_endpoints 134
+done S2_pMIC_median_of_logs 134
+done S3_IC50_only_enzyme_endpoint 131
+done S4_IC50_only_and_pMIC_median_of_logs 131
+done S5_unflagged_MIC_records_median_of_logs 131
+done S6_exclude_MW_gt_700 130
+done S7_unflagged_IC50only_exclude_MW_gt_700 127
+                                    scenario    n  n_scaffolds           target                    model   estimator    rho  ci_lo  ci_hi     R2
+0                   S0_original_archived_oof  134           53             pMIC                        C       Ridge  0.215 -0.086  0.433 -0.118
+1                   S0_original_archived_oof  134           53             pMIC                        C  ExtraTrees  0.276 -0.047  0.572 -0.001
+2                   S0_original_archived_oof  134           53             pMIC                        D       Ridge  0.216 -0.109  0.443 -0.117
+3                   S0_original_archived_oof  134           53             pMIC                        D  ExtraTrees  0.281 -0.025  0.534 -0.024
+4                   S0_original_archived_oof  134           53  delta_pActivity                        C       Ridge  0.050 -0.233  0.389 -0.128
+5                   S0_original_archived_oof  134           53  delta_pActivity                        C  ExtraTrees  0.112 -0.166  0.456 -0.099
+6                   S0_original_archived_oof  134           53  delta_pActivity                        D       Ridge  0.253  0.002  0.491 -0.036
+7                   S0_original_archived_oof  134           53  delta_pActivity                        D  ExtraTrees  0.119 -0.158  0.467 -0.117
+8                   S0_original_archived_oof  134           53             pMIC       harmonic_consensus    unfitted  0.260  0.043  0.433    NaN
+9                   S0_original_archived_oof  134           53             pMIC                 raw_4ALI    unfitted  0.300 -0.000  0.467    NaN
+10                  S0_original_archived_oof  134           53             pMIC     pEnz_plus_mean_shift  Ridge/mean  0.696  0.578  0.793  0.331
+11                  S0_original_archived_oof  134           53             pMIC  pEnz_plus_shift_C_Ridge  Ridge/mean  0.698  0.548  0.811  0.290
+12                  S0_original_archived_oof  134           53             pMIC  pEnz_plus_shift_D_Ridge  Ridge/mean  0.713  0.561  0.820  0.348
+13               S1_refit_original_endpoints  134           53             pMIC                        C       Ridge  0.215 -0.086  0.433 -0.118
+14               S1_refit_original_endpoints  134           53             pMIC                        C  ExtraTrees  0.275 -0.047  0.570 -0.001
+15               S1_refit_original_endpoints  134           53             pMIC                        D       Ridge  0.216 -0.109  0.443 -0.117
+16               S1_refit_original_endpoints  134           53             pMIC                        D  ExtraTrees  0.283 -0.021  0.536 -0.022
+17               S1_refit_original_endpoints  134           53  delta_pActivity                        C       Ridge  0.050 -0.233  0.389 -0.128
+18               S1_refit_original_endpoints  134           53  delta_pActivity                        C  ExtraTrees  0.115 -0.162  0.456 -0.094
+19               S1_refit_original_endpoints  134           53  delta_pActivity                        D       Ridge  0.252  0.002  0.491 -0.036
+20               S1_refit_original_endpoints  134           53  delta_pActivity                        D  ExtraTrees  0.115 -0.160  0.461 -0.119
+21               S1_refit_original_endpoints  134           53             pMIC       harmonic_consensus    unfitted  0.260  0.043  0.433    NaN
+22               S1_refit_original_endpoints  134           53             pMIC                 raw_4ALI    unfitted  0.300 -0.000  0.467    NaN
+23               S1_refit_original_endpoints  134           53             pMIC     pEnz_plus_mean_shift  Ridge/mean  0.696  0.578  0.793  0.331
+24               S1_refit_original_endpoints  134           53             pMIC  pEnz_plus_shift_C_Ridge  Ridge/mean  0.698  0.548  0.811  0.290
+25               S1_refit_original_endpoints  134           53             pMIC  pEnz_plus_shift_D_Ridge  Ridge/mean  0.713  0.561  0.820  0.348
+26                    S2_pMIC_median_of_logs  134           53             pMIC                        C       Ridge  0.222 -0.084  0.440 -0.110
+27                    S2_pMIC_median_of_logs  134           53             pMIC                        C  ExtraTrees  0.286 -0.044  0.578  0.009
+28                    S2_pMIC_median_of_logs  134           53             pMIC                        D       Ridge  0.226 -0.097  0.449 -0.099
+29                    S2_pMIC_median_of_logs  134           53             pMIC                        D  ExtraTrees  0.287 -0.018  0.542 -0.017
+30                    S2_pMIC_median_of_logs  134           53  delta_pActivity                        C       Ridge  0.053 -0.231  0.384 -0.131
+31                    S2_pMIC_median_of_logs  134           53  delta_pActivity                        C  ExtraTrees  0.110 -0.173  0.455 -0.102
+32                    S2_pMIC_median_of_logs  134           53  delta_pActivity                        D       Ridge  0.251 -0.004  0.486 -0.040
+33                    S2_pMIC_median_of_logs  134           53  delta_pActivity                        D  ExtraTrees  0.138 -0.136  0.470 -0.104
+34                    S2_pMIC_median_of_logs  134           53             pMIC       harmonic_consensus    unfitted  0.259  0.040  0.433    NaN
+35                    S2_pMIC_median_of_logs  134           53             pMIC                 raw_4ALI    unfitted  0.303  0.001  0.470    NaN
+36                    S2_pMIC_median_of_logs  134           53             pMIC     pEnz_plus_mean_shift  Ridge/mean  0.694  0.575  0.794  0.331
+37                    S2_pMIC_median_of_logs  134           53             pMIC  pEnz_plus_shift_C_Ridge  Ridge/mean  0.695  0.543  0.810  0.287
+38                    S2_pMIC_median_of_logs  134           53             pMIC  pEnz_plus_shift_D_Ridge  Ridge/mean  0.711  0.559  0.818  0.345
+39              S3_IC50_only_enzyme_endpoint  131           52             pMIC                        C       Ridge  0.224 -0.115  0.464 -0.073
+40              S3_IC50_only_enzyme_endpoint  131           52             pMIC                        C  ExtraTrees  0.493  0.089  0.745  0.260
+41              S3_IC50_only_enzyme_endpoint  131           52             pMIC                        D       Ridge  0.187 -0.184  0.451 -0.215
+42              S3_IC50_only_enzyme_endpoint  131           52             pMIC                        D  ExtraTrees  0.486  0.086  0.734  0.210
+43              S3_IC50_only_enzyme_endpoint  131           52  delta_pActivity                        C       Ridge  0.404  0.032  0.569  0.043
+44              S3_IC50_only_enzyme_endpoint  131           52  delta_pActivity                        C  ExtraTrees  0.220 -0.026  0.515 -0.037
+45              S3_IC50_only_enzyme_endpoint  131           52  delta_pActivity                        D       Ridge  0.328 -0.011  0.491 -0.014
+46              S3_IC50_only_enzyme_endpoint  131           52  delta_pActivity                        D  ExtraTrees  0.199 -0.052  0.493 -0.025
+47              S3_IC50_only_enzyme_endpoint  131           52             pMIC       harmonic_consensus    unfitted  0.260  0.037  0.444    NaN
+48              S3_IC50_only_enzyme_endpoint  131           52             pMIC                 raw_4ALI    unfitted  0.295 -0.003  0.459    NaN
+49              S3_IC50_only_enzyme_endpoint  131           52             pMIC     pEnz_plus_mean_shift  Ridge/mean  0.714  0.588  0.815  0.501
+50              S3_IC50_only_enzyme_endpoint  131           52             pMIC  pEnz_plus_shift_C_Ridge  Ridge/mean  0.751  0.622  0.830  0.551
+51              S3_IC50_only_enzyme_endpoint  131           52             pMIC  pEnz_plus_shift_D_Ridge  Ridge/mean  0.736  0.591  0.820  0.524
+52      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC                        C       Ridge  0.228 -0.116  0.468 -0.066
+53      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC                        C  ExtraTrees  0.495  0.084  0.756  0.260
+54      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC                        D       Ridge  0.195 -0.180  0.460 -0.208
+55      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC                        D  ExtraTrees  0.493  0.088  0.735  0.225
+56      S4_IC50_only_and_pMIC_median_of_logs  131           52  delta_pActivity                        C       Ridge  0.409  0.036  0.570  0.049
+57      S4_IC50_only_and_pMIC_median_of_logs  131           52  delta_pActivity                        C  ExtraTrees  0.215 -0.031  0.515 -0.046
+58      S4_IC50_only_and_pMIC_median_of_logs  131           52  delta_pActivity                        D       Ridge  0.332 -0.011  0.493 -0.012
+59      S4_IC50_only_and_pMIC_median_of_logs  131           52  delta_pActivity                        D  ExtraTrees  0.205 -0.048  0.508 -0.017
+60      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC       harmonic_consensus    unfitted  0.259  0.032  0.442    NaN
+61      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC                 raw_4ALI    unfitted  0.298 -0.002  0.463    NaN
+62      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC     pEnz_plus_mean_shift  Ridge/mean  0.711  0.584  0.813  0.500
+63      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC  pEnz_plus_shift_C_Ridge  Ridge/mean  0.752  0.624  0.830  0.553
+64      S4_IC50_only_and_pMIC_median_of_logs  131           52             pMIC  pEnz_plus_shift_D_Ridge  Ridge/mean  0.736  0.591  0.821  0.525
+65   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC                        C       Ridge  0.225 -0.113  0.457 -0.071
+66   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC                        C  ExtraTrees  0.502  0.097  0.751  0.254
+67   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC                        D       Ridge  0.195 -0.180  0.462 -0.196
+68   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC                        D  ExtraTrees  0.500  0.096  0.734  0.219
+69   S5_unflagged_MIC_records_median_of_logs  131           52  delta_pActivity                        C       Ridge  0.373  0.009  0.539  0.039
+70   S5_unflagged_MIC_records_median_of_logs  131           52  delta_pActivity                        C  ExtraTrees  0.236  0.006  0.509 -0.023
+71   S5_unflagged_MIC_records_median_of_logs  131           52  delta_pActivity                        D       Ridge  0.307 -0.028  0.467 -0.022
+72   S5_unflagged_MIC_records_median_of_logs  131           52  delta_pActivity                        D  ExtraTrees  0.183 -0.063  0.483 -0.042
+73   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC       harmonic_consensus    unfitted  0.261  0.036  0.444    NaN
+74   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC                 raw_4ALI    unfitted  0.301  0.001  0.466    NaN
+75   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC     pEnz_plus_mean_shift  Ridge/mean  0.709  0.582  0.811  0.495
+76   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC  pEnz_plus_shift_C_Ridge  Ridge/mean  0.750  0.623  0.828  0.544
+77   S5_unflagged_MIC_records_median_of_logs  131           52             pMIC  pEnz_plus_shift_D_Ridge  Ridge/mean  0.735  0.592  0.818  0.515
+78                      S6_exclude_MW_gt_700  130           49             pMIC                        C       Ridge  0.140 -0.172  0.427 -0.869
+79                      S6_exclude_MW_gt_700  130           49             pMIC                        C  ExtraTrees  0.321 -0.028  0.635  0.007
+80                      S6_exclude_MW_gt_700  130           49             pMIC                        D       Ridge  0.245 -0.084  0.488 -0.879
+81                      S6_exclude_MW_gt_700  130           49             pMIC                        D  ExtraTrees  0.361  0.011  0.641  0.024
+82                      S6_exclude_MW_gt_700  130           49  delta_pActivity                        C       Ridge  0.199 -0.085  0.471 -0.032
+83                      S6_exclude_MW_gt_700  130           49  delta_pActivity                        C  ExtraTrees  0.143 -0.154  0.496 -0.139
+84                      S6_exclude_MW_gt_700  130           49  delta_pActivity                        D       Ridge  0.332  0.104  0.508 -0.068
+85                      S6_exclude_MW_gt_700  130           49  delta_pActivity                        D  ExtraTrees  0.115 -0.217  0.513 -0.108
+86                      S6_exclude_MW_gt_700  130           49             pMIC       harmonic_consensus    unfitted  0.280  0.064  0.456    NaN
+87                      S6_exclude_MW_gt_700  130           49             pMIC                 raw_4ALI    unfitted  0.324  0.024  0.486    NaN
+88                      S6_exclude_MW_gt_700  130           49             pMIC     pEnz_plus_mean_shift  Ridge/mean  0.697  0.570  0.799  0.325
+89                      S6_exclude_MW_gt_700  130           49             pMIC  pEnz_plus_shift_C_Ridge  Ridge/mean  0.720  0.570  0.821  0.342
+90                      S6_exclude_MW_gt_700  130           49             pMIC  pEnz_plus_shift_D_Ridge  Ridge/mean  0.695  0.560  0.785  0.319
+91   S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC                        C       Ridge  0.103 -0.217  0.370 -0.427
+92   S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC                        C  ExtraTrees  0.455  0.065  0.714  0.227
+93   S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC                        D       Ridge  0.437  0.046  0.634  0.017
+94   S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC                        D  ExtraTrees  0.476  0.089  0.703  0.185
+95   S7_unflagged_IC50only_exclude_MW_gt_700  127           48  delta_pActivity                        C       Ridge  0.313 -0.044  0.487  0.008
+96   S7_unflagged_IC50only_exclude_MW_gt_700  127           48  delta_pActivity                        C  ExtraTrees  0.123 -0.141  0.458 -0.150
+97   S7_unflagged_IC50only_exclude_MW_gt_700  127           48  delta_pActivity                        D       Ridge  0.297  0.016  0.441  0.002
+98   S7_unflagged_IC50only_exclude_MW_gt_700  127           48  delta_pActivity                        D  ExtraTrees  0.092 -0.214  0.514 -0.153
+99   S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC       harmonic_consensus    unfitted  0.281  0.045  0.455    NaN
+100  S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC                 raw_4ALI    unfitted  0.324  0.010  0.490    NaN
+101  S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC     pEnz_plus_mean_shift  Ridge/mean  0.703  0.572  0.808  0.486
+102  S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC  pEnz_plus_shift_C_Ridge  Ridge/mean  0.744  0.598  0.831  0.523
+103  S7_unflagged_IC50only_exclude_MW_gt_700  127           48             pMIC  pEnz_plus_shift_D_Ridge  Ridge/mean  0.737  0.593  0.825  0.520
+                                   scenario    n                               comparison  delta_rho  ci_lo  ci_hi      p
+0                  S0_original_archived_oof  134                      pMIC D vs C (Ridge)      0.000 -0.165  0.167  0.954
+1                  S0_original_archived_oof  134                 pMIC D vs C (ExtraTrees)      0.005 -0.121  0.106  0.954
+2                  S0_original_archived_oof  134           delta_pActivity D vs C (Ridge)      0.202  0.031  0.354  0.015
+3                  S0_original_archived_oof  134  delta_pActivity D Ridge vs C ExtraTrees      0.141 -0.138  0.349  0.480
+4                  S0_original_archived_oof  134  pMIC D ExtraTrees vs harmonic consensus      0.021 -0.333  0.393  0.935
+5                  S0_original_archived_oof  134    pMIC pEnz+shift(D) vs pEnz+mean shift      0.017 -0.082  0.093  0.757
+6                  S0_original_archived_oof  134      pMIC pEnz+shift(D) vs pEnz+shift(C)      0.015 -0.018  0.041  0.325
+7               S1_refit_original_endpoints  134                      pMIC D vs C (Ridge)      0.000 -0.165  0.167  0.954
+8               S1_refit_original_endpoints  134                 pMIC D vs C (ExtraTrees)      0.008 -0.111  0.103  0.898
+9               S1_refit_original_endpoints  134           delta_pActivity D vs C (Ridge)      0.202  0.031  0.354  0.016
+10              S1_refit_original_endpoints  134  delta_pActivity D Ridge vs C ExtraTrees      0.138 -0.141  0.343  0.486
+11              S1_refit_original_endpoints  134  pMIC D ExtraTrees vs harmonic consensus      0.023 -0.331  0.395  0.928
+12              S1_refit_original_endpoints  134    pMIC pEnz+shift(D) vs pEnz+mean shift      0.017 -0.082  0.093  0.757
+13              S1_refit_original_endpoints  134      pMIC pEnz+shift(D) vs pEnz+shift(C)      0.015 -0.018  0.041  0.325
+14                   S2_pMIC_median_of_logs  134                      pMIC D vs C (Ridge)      0.004 -0.155  0.164  0.998
+15                   S2_pMIC_median_of_logs  134                 pMIC D vs C (ExtraTrees)      0.002 -0.125  0.110  0.972
+16                   S2_pMIC_median_of_logs  134           delta_pActivity D vs C (Ridge)      0.197  0.031  0.349  0.015
+17                   S2_pMIC_median_of_logs  134  delta_pActivity D Ridge vs C ExtraTrees      0.140 -0.146  0.347  0.495
+18                   S2_pMIC_median_of_logs  134  pMIC D ExtraTrees vs harmonic consensus      0.028 -0.324  0.404  0.904
+19                   S2_pMIC_median_of_logs  134    pMIC pEnz+shift(D) vs pEnz+mean shift      0.017 -0.083  0.095  0.757
+20                   S2_pMIC_median_of_logs  134      pMIC pEnz+shift(D) vs pEnz+shift(C)      0.016 -0.018  0.043  0.314
+21             S3_IC50_only_enzyme_endpoint  131                      pMIC D vs C (Ridge)     -0.036 -0.172  0.088  0.599
+22             S3_IC50_only_enzyme_endpoint  131                 pMIC D vs C (ExtraTrees)     -0.007 -0.076  0.062  0.795
+23             S3_IC50_only_enzyme_endpoint  131           delta_pActivity D vs C (Ridge)     -0.076 -0.169  0.019  0.125
+24             S3_IC50_only_enzyme_endpoint  131  delta_pActivity D Ridge vs C ExtraTrees      0.108 -0.279  0.389  0.837
+25             S3_IC50_only_enzyme_endpoint  131  pMIC D ExtraTrees vs harmonic consensus      0.226 -0.199  0.605  0.300
+26             S3_IC50_only_enzyme_endpoint  131    pMIC pEnz+shift(D) vs pEnz+mean shift      0.021 -0.089  0.092  0.788
+27             S3_IC50_only_enzyme_endpoint  131      pMIC pEnz+shift(D) vs pEnz+shift(C)     -0.015 -0.059  0.011  0.266
+28     S4_IC50_only_and_pMIC_median_of_logs  131                      pMIC D vs C (Ridge)     -0.033 -0.165  0.093  0.662
+29     S4_IC50_only_and_pMIC_median_of_logs  131                 pMIC D vs C (ExtraTrees)     -0.002 -0.063  0.057  0.808
+30     S4_IC50_only_and_pMIC_median_of_logs  131           delta_pActivity D vs C (Ridge)     -0.077 -0.164  0.019  0.123
+31     S4_IC50_only_and_pMIC_median_of_logs  131  delta_pActivity D Ridge vs C ExtraTrees      0.118 -0.279  0.395  0.822
+32     S4_IC50_only_and_pMIC_median_of_logs  131  pMIC D ExtraTrees vs harmonic consensus      0.234 -0.190  0.615  0.278
+33     S4_IC50_only_and_pMIC_median_of_logs  131    pMIC pEnz+shift(D) vs pEnz+mean shift      0.025 -0.086  0.096  0.738
+34     S4_IC50_only_and_pMIC_median_of_logs  131      pMIC pEnz+shift(D) vs pEnz+shift(C)     -0.016 -0.059  0.010  0.235
+35  S5_unflagged_MIC_records_median_of_logs  131                      pMIC D vs C (Ridge)     -0.029 -0.167  0.104  0.711
+36  S5_unflagged_MIC_records_median_of_logs  131                 pMIC D vs C (ExtraTrees)     -0.002 -0.065  0.051  0.848
+37  S5_unflagged_MIC_records_median_of_logs  131           delta_pActivity D vs C (Ridge)     -0.066 -0.154  0.027  0.168
+38  S5_unflagged_MIC_records_median_of_logs  131  delta_pActivity D Ridge vs C ExtraTrees      0.071 -0.306  0.335  0.940
+39  S5_unflagged_MIC_records_median_of_logs  131  pMIC D ExtraTrees vs harmonic consensus      0.238 -0.184  0.607  0.268
+40  S5_unflagged_MIC_records_median_of_logs  131    pMIC pEnz+shift(D) vs pEnz+mean shift      0.025 -0.083  0.096  0.732
+41  S5_unflagged_MIC_records_median_of_logs  131      pMIC pEnz+shift(D) vs pEnz+shift(C)     -0.015 -0.060  0.012  0.278
+42                     S6_exclude_MW_gt_700  130                      pMIC D vs C (Ridge)      0.106 -0.017  0.198  0.098
+43                     S6_exclude_MW_gt_700  130                 pMIC D vs C (ExtraTrees)      0.041 -0.046  0.128  0.427
+44                     S6_exclude_MW_gt_700  130           delta_pActivity D vs C (Ridge)      0.133 -0.062  0.327  0.306
+45                     S6_exclude_MW_gt_700  130  delta_pActivity D Ridge vs C ExtraTrees      0.189 -0.125  0.431  0.451
+46                     S6_exclude_MW_gt_700  130  pMIC D ExtraTrees vs harmonic consensus      0.081 -0.281  0.476  0.719
+47                     S6_exclude_MW_gt_700  130    pMIC pEnz+shift(D) vs pEnz+mean shift     -0.002 -0.100  0.069  0.890
+48                     S6_exclude_MW_gt_700  130      pMIC pEnz+shift(D) vs pEnz+shift(C)     -0.025 -0.085  0.023  0.323
+49  S7_unflagged_IC50only_exclude_MW_gt_700  127                      pMIC D vs C (Ridge)      0.335  0.059  0.602  0.014
+50  S7_unflagged_IC50only_exclude_MW_gt_700  127                 pMIC D vs C (ExtraTrees)      0.021 -0.069  0.115  0.780
+51  S7_unflagged_IC50only_exclude_MW_gt_700  127           delta_pActivity D vs C (Ridge)     -0.015 -0.119  0.113  0.880
+52  S7_unflagged_IC50only_exclude_MW_gt_700  127  delta_pActivity D Ridge vs C ExtraTrees      0.174 -0.168  0.433  0.662
+53  S7_unflagged_IC50only_exclude_MW_gt_700  127  pMIC D ExtraTrees vs harmonic consensus      0.196 -0.186  0.554  0.344
+54  S7_unflagged_IC50only_exclude_MW_gt_700  127    pMIC pEnz+shift(D) vs pEnz+mean shift      0.034 -0.063  0.093  0.474
+55  S7_unflagged_IC50only_exclude_MW_gt_700  127      pMIC pEnz+shift(D) vs pEnz+shift(C)     -0.006 -0.031  0.024  0.616

@@ -1,0 +1,958 @@
+{
+  "summary": {
+    "poses_dir": "cli_runs/poses_Rminus_6YUR",
+    "cofactor_ref": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors_holo/6YUR_cof_NAP.pdb",
+    "cutoff_A": 2.0,
+    "n_reference_heavy_atoms": 48,
+    "n_poses": 189,
+    "n_overlap": 189,
+    "pct_overlap": 100.0
+  },
+  "poses": [
+    {
+      "pose_file": "CHEMBL109420_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.651,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL109484_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.482,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL109511_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.284,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL110480_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.444,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL111031_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.587,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL111251_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.563,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL111556_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.538,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL1183966_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.365,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL1466536_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.42,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL148515_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.325,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL1652621_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.093,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL1682259_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.633,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL1808155_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.347,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2018876_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.464,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178282_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.691,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178283_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.145,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178284_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.146,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178285_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.797,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178286_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.448,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178287_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.782,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178288_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.082,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178289_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.324,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178291_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.682,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178303_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.423,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178304_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.612,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL2178305_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.609,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL297053_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.563,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL304015_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.559,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL309025_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.53,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL322294_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.488,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322674_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.359,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322675_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.183,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322705_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.272,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322706_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.689,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322707_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.407,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322708_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.519,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322709_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.327,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322710_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.442,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322712_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.37,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322713_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.12,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322716_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.167,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322717_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.477,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322718_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.508,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322720_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.571,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322721_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.105,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322722_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.462,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322723_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.284,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322724_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.509,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322725_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.619,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322726_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.321,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322727_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.384,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322728_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.427,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322729_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.445,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3322730_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.329,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3360252_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.359,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621228_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.591,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621746_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.475,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621747_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.51,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621748_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.196,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621749_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.593,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621750_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.699,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621751_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.25,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621752_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.254,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3621753_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.636,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623390_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.466,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623391_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.601,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623392_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.504,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623393_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.589,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623394_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.442,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623395_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.649,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623396_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.528,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623397_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.614,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623398_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.549,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623399_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.292,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623400_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.202,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623401_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.275,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623402_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.485,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623403_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.425,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623404_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.353,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623405_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.489,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623406_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.584,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623407_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.48,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623408_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.227,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623409_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.501,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623410_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.464,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623411_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.52,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623412_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.478,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623413_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.409,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623414_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.549,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623415_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.419,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623416_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.561,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623417_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.853,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623418_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.589,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623419_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.304,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623420_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.343,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623421_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.551,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623422_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.836,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623423_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.5,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623424_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.278,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623425_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.279,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623426_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.459,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623427_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.733,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623428_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.272,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623429_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.198,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623430_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.566,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623431_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.395,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL3623432_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.663,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4204415_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.423,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4204517_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.607,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4204858_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.782,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4205014_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.204,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4205565_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.298,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4205638_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.517,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4208104_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.886,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4209393_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.404,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4209594_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.525,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4209685_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.391,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4210008_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.503,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4210599_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.589,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4210639_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.291,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4211939_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.596,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4213777_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.529,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4214096_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.416,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4216697_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.332,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4216771_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.644,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4217672_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.653,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4217852_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.254,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4217928_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.374,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL4218049_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.449,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL435896_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.954,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL44183_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.535,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL488937_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.253,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL510257_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.358,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL524665_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.314,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL525803_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.19,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5268393_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.59,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5512489_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.428,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5512560_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.199,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5517666_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.383,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5517840_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.255,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5517869_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.278,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5517992_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.422,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5523412_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.152,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5523536_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.181,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5523560_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.473,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5527839_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.334,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5527934_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.198,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5532053_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.385,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5532124_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.144,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5537044_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.214,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5542096_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.671,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5542487_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.148,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5555874_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.295,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5555931_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.421,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5556257_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.005,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5556320_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.19,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5556451_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.152,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5556601_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.249,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5556664_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.262,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5557328_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.189,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5557433_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.167,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5557878_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.272,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5558160_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.346,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5558975_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.181,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL5559358_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.783,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL565827_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.311,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL566043_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.371,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL566647_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.386,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL566655_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.181,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL566665_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.786,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL566666_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.804,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL567711_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.591,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL568359_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.359,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL571088_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.274,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL586043_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.214,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL62542_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 1.075,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL64645_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.763,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL65873_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.476,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL65913_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.751,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL65914_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.455,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL66526_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.718,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL72232_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.561,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL72900_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.367,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "CHEMBL849_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.788,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "Chloramphenicol_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.559,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "GDL05_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.757,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "GDL09_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.683,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "GDL22_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.42,
+      "overlap_lt_cutoff": true
+    },
+    {
+      "pose_file": "GDL25_6YUR.pdbqt",
+      "min_dist_to_ref_cofactor_A": 0.474,
+      "overlap_lt_cutoff": true
+    }
+  ]
+}

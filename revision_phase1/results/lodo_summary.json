@@ -1,0 +1,11 @@
+{
+ "retained_records": 571,
+ "retained_mic": 414,
+ "retained_ic50": 157,
+ "documents": 33,
+ "documents_spanning_multiple_scaffold_folds": 14,
+ "compounds_single_document": 111,
+ "single_document_compounds": 110,
+ "documents_in_single_document_subset": 10,
+ "scaffold_overlaps_between_heldout_document_and_training": 0
+}

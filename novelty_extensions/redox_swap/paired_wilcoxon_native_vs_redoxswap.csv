@@ -1,0 +1,10 @@
+comparison,n,mean_native,mean_swap,spearman_native_vs_swap,statistic,p,note,n_nonzero,median_diff,max_abs_diff
+4D44: R+_swap (NDP) vs R+_native (NAP),189,-5.412,-5.412,1.0,,,all paired differences are exactly zero; Wilcoxon undefined,0,0.0,0.0
+4ALK: R+_swap (NDP) vs R+_native (NAP),189,-5.129,-5.129,0.9999999999999999,,,all paired differences are exactly zero; Wilcoxon undefined,0,0.0,0.0
+4CV1: R+_swap (NAP) vs R+_native (NDP),189,-7.759,-7.759,1.0,,,all paired differences are exactly zero; Wilcoxon undefined,0,0.0,0.0
+6YUR: R+_swap (NDP) vs R+_native (NAP),189,-7.483,-7.483,1.0,,,all paired differences are exactly zero; Wilcoxon undefined,0,0.0,0.0
+4ALI: R+_swap (NDP) vs R+_native (NAP),189,-6.223,-6.223,1.0,,,all paired differences are exactly zero; Wilcoxon undefined,0,0.0,0.0
+4CV0: R+_swap (NAP) vs R+_native (NDP),189,-8.986,-8.986,1.0,,,all paired differences are exactly zero; Wilcoxon undefined,0,0.0,0.0
+Pooled same-backbone: NDP state vs NAP state (189 ligands x 6 backbones),1134,-6.832,-6.832,1.0,,,all paired differences are exactly zero; Wilcoxon undefined,0,0.0,0.0
+Per-ligand mean over 6 backbones: NDP state vs NAP state,189,-6.832,-6.832,1.0,,,all paired differences are exactly zero; Wilcoxon undefined,0,0.0,0.0
+"Context (confounded): native NDP structures (4CV1,4CV0) vs native NAP structures (4D44,4ALK,6YUR,4ALI), per-ligand means",189,-6.062,-8.372,0.24942075883047127,881.5,5.862259381973058e-27,,189,-1.163750000000002,55.36725000000001

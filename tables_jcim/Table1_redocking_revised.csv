@@ -1,0 +1,7 @@
+PDB,Resolution_A,Cofactor,Native_ligand,Rminus_top1_Vina,Rminus_top1_RMSD,Rminus_best_of_9_RMSD,Rminus_pass,Rplus_top1_Vina,Rplus_top1_RMSD,Rplus_best_of_3_RMSD,Rplus_pass,Reference
+4D44,1.8,NAP,JA3,-7.904,4.538,0.495,False,-10.187,0.365,0.365,True,Schiebel et al. (2015) [9]
+4ALK,1.9,NAP,E9P,-8.005,4.622,0.655,False,-9.859,0.512,0.512,True,Schiebel et al. (2012) [7]
+4CV1,1.95,NDP,PT6,-8.964,4.58,4.577,False,-10.004,0.62,0.62,True,Schiebel et al. (2014) [8]
+6YUR,1.96,NAP,F9T,-9.711,6.619,2.621,False,-10.966,1.538,1.458,True,Eltschkner et al. (2021) [10]
+4ALI,2.1,NAP,TCL,-7.737,4.74,4.064,False,-8.664,0.347,0.347,True,Schiebel et al. (2012) [7]
+4CV0,2.2,NDP,PT6,-8.926,4.685,4.685,False,-9.359,0.616,0.616,True,Schiebel et al. (2014) [8]

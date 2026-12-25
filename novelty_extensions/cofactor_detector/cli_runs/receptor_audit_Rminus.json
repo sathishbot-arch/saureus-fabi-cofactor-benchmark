@@ -1,0 +1,134 @@
+[
+  {
+    "file": "4ALI_receptor_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors/4ALI_receptor_holo.pdbqt",
+    "total_atoms": 3926,
+    "protein_atoms": 3926,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 0,
+    "cofactor_instances": [],
+    "cofactor_heavy_atoms": 0,
+    "cofactor_total_atoms": 0,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [
+      "COFACTOR_MISSING"
+    ],
+    "status": "FLAG"
+  },
+  {
+    "file": "4ALK_receptor_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors/4ALK_receptor_holo.pdbqt",
+    "total_atoms": 3924,
+    "protein_atoms": 3924,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 0,
+    "cofactor_instances": [],
+    "cofactor_heavy_atoms": 0,
+    "cofactor_total_atoms": 0,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [
+      "COFACTOR_MISSING"
+    ],
+    "status": "FLAG"
+  },
+  {
+    "file": "4CV0_receptor_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors/4CV0_receptor_holo.pdbqt",
+    "total_atoms": 3926,
+    "protein_atoms": 3926,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 0,
+    "cofactor_instances": [],
+    "cofactor_heavy_atoms": 0,
+    "cofactor_total_atoms": 0,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [
+      "COFACTOR_MISSING"
+    ],
+    "status": "FLAG"
+  },
+  {
+    "file": "4CV1_receptor_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors/4CV1_receptor_holo.pdbqt",
+    "total_atoms": 4051,
+    "protein_atoms": 4051,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 0,
+    "cofactor_instances": [],
+    "cofactor_heavy_atoms": 0,
+    "cofactor_total_atoms": 0,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [
+      "COFACTOR_MISSING"
+    ],
+    "status": "FLAG"
+  },
+  {
+    "file": "4D44_receptor_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors/4D44_receptor_holo.pdbqt",
+    "total_atoms": 3926,
+    "protein_atoms": 3926,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 0,
+    "cofactor_instances": [],
+    "cofactor_heavy_atoms": 0,
+    "cofactor_total_atoms": 0,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [
+      "COFACTOR_MISSING"
+    ],
+    "status": "FLAG"
+  },
+  {
+    "file": "6YUR_receptor_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors/6YUR_receptor_holo.pdbqt",
+    "total_atoms": 3940,
+    "protein_atoms": 3940,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 0,
+    "cofactor_instances": [],
+    "cofactor_heavy_atoms": 0,
+    "cofactor_total_atoms": 0,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [
+      "COFACTOR_MISSING"
+    ],
+    "status": "FLAG"
+  }
+]

@@ -1,0 +1,13 @@
+pdb,cofactor,native_ligand,state,poses_returned,top1_rmsd,best_rmsd,first_rank_below_2A,top1_pass,any_pose_pass
+4D44,NAP,JA3,Rminus,9,4.538,0.495,2.0,False,True
+4ALK,NAP,E9P,Rminus,9,4.622,0.655,2.0,False,True
+4CV1,NDP,PT6,Rminus,9,4.58,4.577,,False,False
+6YUR,NAP,F9T,Rminus,9,6.619,2.621,,False,False
+4ALI,NAP,TCL,Rminus,9,4.74,4.064,,False,False
+4CV0,NDP,PT6,Rminus,9,4.685,4.685,,False,False
+4D44,NAP,JA3,Rplus,7,0.365,0.365,1.0,True,True
+4ALK,NAP,E9P,Rplus,8,0.512,0.512,1.0,True,True
+4CV1,NDP,PT6,Rplus,9,0.62,0.62,1.0,True,True
+6YUR,NAP,F9T,Rplus,9,1.538,1.458,1.0,True,True
+4ALI,NAP,TCL,Rplus,9,0.347,0.347,1.0,True,True
+4CV0,NDP,PT6,Rplus,9,0.616,0.616,1.0,True,True

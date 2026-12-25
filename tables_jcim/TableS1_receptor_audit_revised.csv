@@ -1,0 +1,7 @@
+PDB,Resolution_A,Cofactor,Native_ligand,Rminus_total_atoms,Rminus_cofactor_atoms,Rminus_UNL_atoms,Rplus_total_atoms,Rplus_cofactor_atoms,Rplus_cofactor_polar_H,Rplus_cofactor_heavy,Rplus_UNL_atoms
+4D44,1.8,NAP,JA3,3926,0,0,3981,55,7,48,0
+4ALK,1.9,NAP,E9P,3924,0,0,3979,55,7,48,0
+4CV1,1.95,NDP,PT6,4051,0,0,4106,55,7,48,0
+6YUR,1.96,NAP,F9T,3940,0,0,3995,55,7,48,0
+4ALI,2.1,NAP,TCL,3926,0,0,3981,55,7,48,0
+4CV0,2.2,NDP,PT6,3926,0,0,3981,55,7,48,0

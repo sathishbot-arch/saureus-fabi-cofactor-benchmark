@@ -1,0 +1,28 @@
+{
+ "n_total": 184,
+ "censor_type_counts": {
+  "exact": 134,
+  "right_censored_MIC (MIC > X; pMIC left-censored)": 46,
+  "left_censored_MIC (MIC <= X; pMIC right-censored)": 4
+ },
+ "right_censored_MIC_threshold_counts": {
+  "20.0": 23,
+  "32.0": 7,
+  "64.0": 7,
+  "200.0": 9
+ },
+ "left_censored_MIC_threshold_counts": {
+  "0.016": 3,
+  "0.063": 1
+ },
+ "record_relation_counts_all": {
+  "=": 482,
+  ">": 122,
+  "<=": 14
+ },
+ "scaffolds_134": 53,
+ "scaffolds_184": 68,
+ "scaffolds_added": 15,
+ "censored_compounds_on_new_scaffolds": 27,
+ "pEnz_missing_184": 0
+}

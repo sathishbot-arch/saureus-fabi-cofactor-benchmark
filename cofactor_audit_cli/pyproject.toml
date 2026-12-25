@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cofactor-audit"
+version = "0.1.0"
+description = "Audit docking receptors and poses for missing, duplicated or stray cofactors and for cofactor-cleft overlap artifacts."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22"]
+authors = [{ name = "Sathish Kumar Kamaraj" }]
+keywords = ["docking", "cofactor", "AutoDock Vina", "PDBQT", "quality control"]
+
+[project.scripts]
+cofactor-audit = "cofactor_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cofactor_audit*"]

@@ -1,0 +1,40 @@
+MODEL 1
+REMARK VINA RESULT:    -8.218      0.000      0.000
+REMARK INTER + INTRA:         -10.114
+REMARK INTER:                  -9.900
+REMARK INTRA:                  -0.214
+REMARK UNBOUND:                -0.214
+REMARK SMILES CCc1cc(O)c(Oc2ccccc2)cc1F
+REMARK SMILES IDX 3 1 4 2 5 3 7 4 15 5 16 6 17 7 2 8 1 9 6 10 8 12 9 13 10 14
+REMARK SMILES IDX 14 15 11 16 13 17 12 18
+REMARK H PARENT 6 11
+ROOT
+ATOM      1  C   UNL     1      16.872 -24.663  -1.333  1.00  0.00    -0.009 A 
+ATOM      2  C   UNL     1      17.819 -25.696  -1.411  1.00  0.00    +0.057 A 
+ATOM      3  C   UNL     1      18.400 -26.017  -2.639  1.00  0.00    +0.158 A 
+ATOM      4  C   UNL     1      18.061 -25.296  -3.790  1.00  0.00    +0.171 A 
+ATOM      5  C   UNL     1      17.107 -24.283  -3.726  1.00  0.00    +0.090 A 
+ATOM      6  C   UNL     1      16.532 -23.969  -2.501  1.00  0.00    +0.130 A 
+ATOM      7  F   UNL     1      15.632 -22.976  -2.445  1.00  0.00    -0.207 F 
+ENDROOT
+BRANCH   1   8
+ATOM      8  C   UNL     1      16.247 -24.290  -0.014  1.00  0.00    +0.035 C 
+ATOM      9  C   UNL     1      14.809 -24.773   0.086  1.00  0.00    +0.009 C 
+ENDBRANCH   1   8
+BRANCH   3  10
+ATOM     10  O   UNL     1      19.294 -27.045  -2.727  1.00  0.00    -0.504 OA
+ATOM     11  H   UNL     1      18.926 -27.748  -3.286  1.00  0.00    +0.293 HD
+ENDBRANCH   3  10
+BRANCH   4  12
+ATOM     12  O   UNL     1      18.585 -25.599  -5.024  1.00  0.00    -0.453 OA
+BRANCH  12  13
+ATOM     13  C   UNL     1      17.775 -26.279  -5.908  1.00  0.00    +0.127 A 
+ATOM     14  C   UNL     1      16.512 -26.789  -5.592  1.00  0.00    +0.047 A 
+ATOM     15  C   UNL     1      18.314 -26.503  -7.178  1.00  0.00    +0.047 A 
+ATOM     16  C   UNL     1      15.785 -27.496  -6.552  1.00  0.00    +0.004 A 
+ATOM     17  C   UNL     1      17.586 -27.210  -8.135  1.00  0.00    +0.004 A 
+ATOM     18  C   UNL     1      16.320 -27.705  -7.823  1.00  0.00    +0.000 A 
+ENDBRANCH  12  13
+ENDBRANCH   4  12
+TORSDOF 4
+ENDMDL

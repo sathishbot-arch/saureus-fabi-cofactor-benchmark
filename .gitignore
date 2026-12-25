@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.venv-*/
+venv/
+
+# Regenerable AutoDock Vina affinity maps (not distributed)
+*.map
+
+# Manuscript drafts and archives
+*.docx
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db

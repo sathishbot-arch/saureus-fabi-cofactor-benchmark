@@ -1,0 +1,17 @@
+{
+ "folds_match_archived": true,
+ "best_estimators": {
+  "pMIC": {
+   "A": "RandomForest",
+   "B": "ExtraTrees",
+   "C": "ExtraTrees",
+   "D": "ExtraTrees"
+  },
+  "delta_pActivity": {
+   "A": "HistGBR",
+   "B": "ExtraTrees",
+   "C": "ExtraTrees",
+   "D": "Ridge"
+  }
+ }
+}

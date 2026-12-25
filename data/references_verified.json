@@ -1,0 +1,318 @@
+[
+  {
+    "ref_num": 1,
+    "doi": "10.1021/acsomega.6c06382",
+    "status": "VERIFIED",
+    "authors": [
+      "Marbán-González, Alberto",
+      "Varela-Jiménez, Jesús Elías",
+      "Cruz-Martínez, Yesica R.",
+      "Pérez-Valera, Olivia",
+      "Delgado, Guillermo",
+      "Delgado, Tzasna Hernández",
+      "Nolasco-Quintana, Ninfa Yaret",
+      "Alvarez, Laura",
+      "Medina-Franco, José L."
+    ],
+    "year": 2026,
+    "title": "Computational and Experimental Testing of Natural Products Against Staphylococcus aureus",
+    "journal": "",
+    "journal_full": "ACS Omega",
+    "volume": "",
+    "issue": "",
+    "page": ""
+  },
+  {
+    "ref_num": 2,
+    "doi": "10.1038/nrd2201",
+    "status": "VERIFIED",
+    "authors": [
+      "Payne, David J.",
+      "Gwynn, Michael N.",
+      "Holmes, David J.",
+      "Pompliano, David L."
+    ],
+    "year": 2007,
+    "title": "Drugs for bad bugs: confronting the challenges of antibacterial discovery",
+    "journal": "Nat Rev Drug Discov",
+    "journal_full": "Nature Reviews Drug Discovery",
+    "volume": "6",
+    "issue": "1",
+    "page": "29-40"
+  },
+  {
+    "ref_num": 3,
+    "doi": "10.1128/cmr.00030-10",
+    "status": "VERIFIED",
+    "authors": [
+      "Silver, Lynn L."
+    ],
+    "year": 2011,
+    "title": "Challenges of Antibacterial Discovery",
+    "journal": "Clin Microbiol Rev",
+    "journal_full": "Clinical Microbiology Reviews",
+    "volume": "24",
+    "issue": "1",
+    "page": "71-109"
+  },
+  {
+    "ref_num": 4,
+    "doi": "10.1038/nature22308",
+    "status": "VERIFIED",
+    "authors": [
+      "Richter, Michelle F.",
+      "Drown, Bryon S.",
+      "Riley, Andrew P.",
+      "Garcia, Alfredo",
+      "Shirai, Tomohiro",
+      "Svec, Riley L.",
+      "Hergenrother, Paul J."
+    ],
+    "year": 2017,
+    "title": "Predictive compound accumulation rules yield a broad-spectrum antibiotic",
+    "journal": "Nature",
+    "journal_full": "Nature",
+    "volume": "545",
+    "issue": "7654",
+    "page": "299-304"
+  },
+  {
+    "ref_num": 5,
+    "doi": "10.1128/aac.00400-09",
+    "status": "VERIFIED",
+    "authors": [
+      "Karlowsky, James A.",
+      "Kaplan, Nachum",
+      "Hafkin, Barry",
+      "Hoban, Daryl J.",
+      "Zhanel, George G."
+    ],
+    "year": 2009,
+    "title": "AFN-1252, a FabI Inhibitor, Demonstrates a Staphylococcus-Specific Spectrum of Activity",
+    "journal": "Antimicrob Agents Chemother",
+    "journal_full": "Antimicrobial Agents and Chemotherapy",
+    "volume": "53",
+    "issue": "8",
+    "page": "3544-3548"
+  },
+  {
+    "ref_num": 6,
+    "doi": "10.1074/jbc.m113.512905",
+    "status": "VERIFIED",
+    "authors": [
+      "Yao, Jiangwei",
+      "Maxwell, John B.",
+      "Rock, Charles O."
+    ],
+    "year": 2013,
+    "title": "Resistance to AFN-1252 Arises from Missense Mutations in Staphylococcus aureus Enoyl-acyl Carrier Protein Reductase (FabI)",
+    "journal": "Journal of Biological Chemistry",
+    "journal_full": "Journal of Biological Chemistry",
+    "volume": "288",
+    "issue": "51",
+    "page": "36261-36271"
+  },
+  {
+    "ref_num": 7,
+    "doi": "10.1016/j.str.2012.03.013",
+    "status": "VERIFIED",
+    "authors": [
+      "Schiebel, Johannes",
+      "Chang, Andrew",
+      "Lu, Hao",
+      "Baxter, Michael V.",
+      "Tonge, Peter J.",
+      "Kisker, Caroline"
+    ],
+    "year": 2012,
+    "title": "Staphylococcus aureus FabI: Inhibition, Substrate Recognition, and Potential Implications for In Vivo Essentiality",
+    "journal": "Structure",
+    "journal_full": "Structure",
+    "volume": "20",
+    "issue": "5",
+    "page": "802-813"
+  },
+  {
+    "ref_num": 8,
+    "doi": "10.1074/jbc.m113.532804",
+    "status": "VERIFIED",
+    "authors": [
+      "Schiebel, Johannes",
+      "Chang, Andrew",
+      "Shah, Sonam",
+      "Lu, Yang",
+      "Liu, Li",
+      "Pan, Pan",
+      "Hirschbeck, Maria W.",
+      "Tareilus, Mona",
+      "Eltschkner, Sandra",
+      "Yu, Weixuan",
+      "Cummings, Jason E.",
+      "Knudson, Susan E.",
+      "Bommineni, Gopal R.",
+      "Walker, Stephen G.",
+      "Slayden, Richard A.",
+      "Sotriffer, Christoph A.",
+      "Tonge, Peter J.",
+      "Kisker, Caroline"
+    ],
+    "year": 2014,
+    "title": "Rational Design of Broad Spectrum Antibacterial Activity Based on a Clinically Relevant Enoyl-Acyl Carrier Protein (ACP) Reductase Inhibitor",
+    "journal": "Journal of Biological Chemistry",
+    "journal_full": "Journal of Biological Chemistry",
+    "volume": "289",
+    "issue": "23",
+    "page": "15987-16005"
+  },
+  {
+    "ref_num": 9,
+    "doi": "10.1021/bi5014358",
+    "status": "VERIFIED",
+    "authors": [
+      "Schiebel, Johannes",
+      "Chang, Andrew",
+      "Merget, Benjamin",
+      "Bommineni, Gopal R.",
+      "Yu, Weixuan",
+      "Spagnuolo, Lauren A.",
+      "Baxter, Michael V.",
+      "Tareilus, Mona",
+      "Tonge, Peter J.",
+      "Kisker, Caroline",
+      "Sotriffer, Christoph A."
+    ],
+    "year": 2015,
+    "title": "An Ordered Water Channel in Staphylococcus aureus FabI: Unraveling the Mechanism of Substrate Recognition and Reduction",
+    "journal": "Biochemistry",
+    "journal_full": "Biochemistry",
+    "volume": "54",
+    "issue": "10",
+    "page": "1943-1955"
+  },
+  {
+    "ref_num": 10,
+    "doi": "10.1021/acsinfecdis.0c00437",
+    "status": "VERIFIED",
+    "authors": [
+      "Eltschkner, Sandra",
+      "Kehrein, Josef",
+      "Le, Thien Anh",
+      "Davoodi, Shabnam",
+      "Merget, Benjamin",
+      "Basak, Sneha",
+      "Weinrich, Jonas D.",
+      "Schiebel, Johannes",
+      "Tonge, Peter J.",
+      "Engels, Bernd",
+      "Sotriffer, Christoph",
+      "Kisker, Caroline"
+    ],
+    "year": 2021,
+    "title": "A Long Residence Time Enoyl-Reductase Inhibitor Explores an Extended Binding Region with Isoenzyme-Dependent Tautomer Adaptation and Differential Substrate-Binding Loop Closure",
+    "journal": "ACS Infect. Dis.",
+    "journal_full": "ACS Infectious Diseases",
+    "volume": "7",
+    "issue": "4",
+    "page": "746-758"
+  },
+  {
+    "ref_num": 11,
+    "doi": "10.1093/nar/gkad1004",
+    "status": "VERIFIED",
+    "authors": [
+      "Zdrazil, Barbara",
+      "Felix, Eloy",
+      "Hunter, Fiona",
+      "Manners, Emma J",
+      "Blackshaw, James",
+      "Corbett, Sybilla",
+      "de Veij, Marleen",
+      "Ioannidis, Harris",
+      "Lopez, David Mendez",
+      "Mosquera, Juan F",
+      "Magarinos, Maria Paula",
+      "Bosc, Nicolas",
+      "Arcila, Ricardo",
+      "Kizilören, Tevfik",
+      "Gaulton, Anna",
+      "Bento, A Patrícia",
+      "Adasme, Melissa F",
+      "Monecke, Peter",
+      "Landrum, Gregory A",
+      "Leach, Andrew R"
+    ],
+    "year": 2024,
+    "title": "The ChEMBL Database in 2023: a drug discovery platform spanning multiple bioactivity data types and time periods",
+    "journal": "",
+    "journal_full": "Nucleic Acids Research",
+    "volume": "52",
+    "issue": "D1",
+    "page": "D1180-D1192"
+  },
+  {
+    "ref_num": 12,
+    "doi": "10.1002/jcc.21334",
+    "status": "VERIFIED",
+    "authors": [
+      "Trott, Oleg",
+      "Olson, Arthur J."
+    ],
+    "year": 2010,
+    "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+    "journal": "J Comput Chem",
+    "journal_full": "Journal of Computational Chemistry",
+    "volume": "31",
+    "issue": "2",
+    "page": "455-461"
+  },
+  {
+    "ref_num": 13,
+    "doi": "10.1021/acs.jcim.1c00203",
+    "status": "VERIFIED",
+    "authors": [
+      "Eberhardt, Jerome",
+      "Santos-Martins, Diogo",
+      "Tillack, Andreas F.",
+      "Forli, Stefano"
+    ],
+    "year": 2021,
+    "title": "AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings",
+    "journal": "J. Chem. Inf. Model.",
+    "journal_full": "Journal of Chemical Information and Modeling",
+    "volume": "61",
+    "issue": "8",
+    "page": "3891-3898"
+  },
+  {
+    "ref_num": 14,
+    "doi": "10.1021/ci600426e",
+    "status": "VERIFIED",
+    "authors": [
+      "Truchon, Jean-François",
+      "Bayly, Christopher I."
+    ],
+    "year": 2007,
+    "title": "Evaluating Virtual Screening Methods: Good and Bad Metrics for the “Early Recognition” Problem",
+    "journal": "J. Chem. Inf. Model.",
+    "journal_full": "Journal of Chemical Information and Modeling",
+    "volume": "47",
+    "issue": "2",
+    "page": "488-508"
+  },
+  {
+    "ref_num": 15,
+    "doi": "10.1021/jm9602928",
+    "status": "VERIFIED",
+    "authors": [
+      "Bemis, Guy W.",
+      "Murcko, Mark A."
+    ],
+    "year": 1996,
+    "title": "The Properties of Known Drugs. 1. Molecular Frameworks",
+    "journal": "J. Med. Chem.",
+    "journal_full": "Journal of Medicinal Chemistry",
+    "volume": "39",
+    "issue": "15",
+    "page": "2887-2893"
+  }
+]

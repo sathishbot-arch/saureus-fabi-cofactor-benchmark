@@ -1,0 +1,23 @@
+{
+ "screening_pose_files": {
+  "Rminus": {
+   "files": 1134,
+   "models_min": 1,
+   "models_max": 1
+  },
+  "Rplus": {
+   "files": 1134,
+   "models_min": 1,
+   "models_max": 1
+  }
+ },
+ "Rplus_overlaps": {
+  "total": 14,
+  "compounds": {
+   "CHEMBL5268393": 6,
+   "CHEMBL524665": 5,
+   "CHEMBL525803": 2,
+   "CHEMBL1682259": 1
+  }
+ }
+}

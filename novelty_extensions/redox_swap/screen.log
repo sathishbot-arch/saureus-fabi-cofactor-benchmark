@@ -1,0 +1,12 @@
+ligands=189 tasks=192
+20/192 batches, 120 poses, 563s
+40/192 batches, 237 poses, 1229s
+60/192 batches, 357 poses, 1774s
+80/192 batches, 474 poses, 2423s
+100/192 batches, 591 poses, 2934s
+120/192 batches, 711 poses, 3340s
+140/192 batches, 828 poses, 3798s
+160/192 batches, 945 poses, 4225s
+180/192 batches, 1065 poses, 4575s
+192/192 batches, 1134 poses, 4775s
+done 1134 nan 0 4776s

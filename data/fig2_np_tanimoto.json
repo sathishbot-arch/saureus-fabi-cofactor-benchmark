@@ -1,0 +1,75 @@
+{
+ "np": {
+  "GDL05": {
+   "name": "Kaurenoic acid",
+   "smiles": "C=C1C[C@@]23CC[C@H]4[C@@](C)(CCC[C@@]4(C)C(=O)O)[C@@H]2CC[C@@H]1C3",
+   "cid": 73062,
+   "mw": 302.45799999999997,
+   "clogp": 5.040100000000004,
+   "tpsa": 37.3,
+   "Tmax_paired184": 0.16666666666666666,
+   "nn_paired": "CHEMBL4209594",
+   "nn_paired_smiles": "CC(=O)Nc1ccc(/C=C/C(=O)N2CCC(c3ccccc3)C2)cn1",
+   "Tmax_fabi370": 0.16666666666666666,
+   "nn_fabi": "CHEMBL4209594",
+   "median_sim_paired": 0.07335007173601148
+  },
+  "GDL22": {
+   "name": "Botogenin",
+   "smiles": "C[C@@H]1CC[C@@]2(OC1)O[C@H]1C[C@H]3[C@@H]4CC=C5C[C@@H](O)CC[C@]5(C)[C@H]4CC(=O)[C@]3(C)[C@H]1[C@@H]2C",
+   "cid": 20054922,
+   "mw": 428.6130000000003,
+   "clogp": 4.8929000000000045,
+   "tpsa": 55.760000000000005,
+   "Tmax_paired184": 0.11764705882352941,
+   "nn_paired": "CHEMBL4204415",
+   "nn_paired_smiles": "CC(=O)Nc1ccc(/C=C/C(=O)N2CCC(c3ccc4c(c3)OCO4)C2)cn1",
+   "Tmax_fabi370": 0.15,
+   "nn_fabi": "CHEMBL463175",
+   "median_sim_paired": 0.08421052631578947
+  },
+  "GDL09": {
+   "name": "Taxoquinone",
+   "smiles": "CC(C)C1=C(O)C2=C(C(=O)C1=O)C1(C)CCCC(C)(C)C1CC2O",
+   "cid": 99965,
+   "mw": 332.44,
+   "clogp": 3.5001000000000024,
+   "tpsa": 74.60000000000001,
+   "Tmax_paired184": 0.12345679012345678,
+   "nn_paired": "CHEMBL5523560",
+   "nn_paired_smiles": "Cc1c(Br)cccc1N1CC(c2nc3ccccc3n2C(C)C)CC1=O",
+   "Tmax_fabi370": 0.1323529411764706,
+   "nn_fabi": "CHEMBL463175",
+   "median_sim_paired": 0.07467144563918757
+  },
+  "GDL25": {
+   "name": "Hecogenin acetate",
+   "smiles": "CC(=O)O[C@H]1CC[C@@]2(C)[C@@H](CC[C@@H]3[C@@H]2CC(=O)[C@]2(C)[C@@H]4[C@H](C[C@@H]32)O[C@]2(CC[C@@H](C)CO2)[C@H]4C)C1",
+   "cid": 101906,
+   "mw": 472.6660000000004,
+   "clogp": 5.543600000000006,
+   "tpsa": 61.83,
+   "Tmax_paired184": 0.125,
+   "nn_paired": "CHEMBL4204415",
+   "nn_paired_smiles": "CC(=O)Nc1ccc(/C=C/C(=O)N2CCC(c3ccc4c(c3)OCO4)C2)cn1",
+   "Tmax_fabi370": 0.13333333333333333,
+   "nn_fabi": "CHEMBL3676406",
+   "median_sim_paired": 0.08080808080808081
+  },
+  "Chloramphenicol": {
+   "name": "Chloramphenicol",
+   "smiles": "O=C(N[C@H](CO)[C@H](O)c1ccc([N+](=O)[O-])cc1)C(Cl)Cl",
+   "cid": 5959,
+   "mw": 323.13200000000006,
+   "clogp": 0.9089999999999998,
+   "tpsa": 112.70000000000002,
+   "Tmax_paired184": 0.1506849315068493,
+   "nn_paired": "CHEMBL3621750",
+   "nn_paired_smiles": "O=c1cc(COc2ccccc2)[nH]cc1Oc1cccc([N+](=O)[O-])c1Cl",
+   "Tmax_fabi370": 0.19402985074626866,
+   "nn_fabi": "CHEMBL433836",
+   "median_sim_paired": 0.0812382149591452
+  }
+ },
+ "loo_median": 0.787847790507365
+}

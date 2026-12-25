@@ -1,0 +1,29 @@
+cohort,comparison,baseline,model,delta_c,dc_lo,dc_hi,p_dc,delta_auc,da_lo,da_hi,p_da
+n184_all,D vs C (Tobit),Tobit_C,Tobit_D,0.003,-0.0227,0.0314,0.7904,-0.0094,-0.0496,0.0317,0.692
+n184_all,D vs C (CoxPH),CoxPH_C,CoxPH_D,-0.0052,-0.1063,0.0718,0.8372,0.002,-0.1397,0.1258,0.9684
+n184_all,D vs C (CoxGB),CoxGB_C,CoxGB_D,0.021,-0.0342,0.0701,0.4672,0.0362,-0.031,0.1087,0.2748
+n184_all,D vs C (naive bound Ridge),NaiveBoundRidge_C,NaiveBoundRidge_D,0.0056,-0.029,0.044,0.754,-0.0038,-0.0595,0.0596,0.9184
+n184_all,Tobit D vs raw R+ 4CV0,raw_Rplus_4CV0,Tobit_D,0.0201,-0.0809,0.1122,0.6356,0.0222,-0.1448,0.1626,0.7548
+n184_all,CoxPH D vs raw R+ 4CV0,raw_Rplus_4CV0,CoxPH_D,0.0053,-0.1122,0.1013,0.9636,0.0145,-0.1687,0.1728,0.8912
+n184_all,CoxGB D vs raw R+ 4CV0,raw_Rplus_4CV0,CoxGB_D,0.1366,0.0364,0.2238,0.0032,0.2063,0.0571,0.3409,0.0036
+n184_all,Tobit D vs harmonic consensus,harmonic_rank_consensus,Tobit_D,0.0075,-0.1014,0.1508,0.866,-0.0125,-0.1874,0.1865,0.9184
+n184_all,CoxGB D vs harmonic consensus,harmonic_rank_consensus,CoxGB_D,0.1239,0.0509,0.2009,0.0008,0.1716,0.069,0.2694,0.002
+n184_all,harmonic consensus vs raw R+ 4CV0,raw_Rplus_4CV0,harmonic_rank_consensus,0.0126,-0.0936,0.0952,0.8436,0.0347,-0.1027,0.1507,0.654
+n184_all,pEnz+Tobit shift D vs pEnz+mean shift,pEnz_plus_train_mean_shift,pEnz_plus_Tobit_shift_D,0.0071,-0.0029,0.0159,0.1552,0.0087,-0.0031,0.0201,0.1592
+n184_all,pEnz+Tobit shift D vs pEnz+Tobit shift C,pEnz_plus_Tobit_shift_C,pEnz_plus_Tobit_shift_D,0.0013,-0.0092,0.0119,0.7956,0.0062,-0.0053,0.0168,0.3044
+n184_all,pEnz vs harmonic consensus,harmonic_rank_consensus,pEnz,0.2238,0.1554,0.3068,0.0,0.2755,0.1884,0.3734,0.0
+n184_all,CoxGB D vs pEnz,pEnz,CoxGB_D,-0.0999,-0.1579,-0.0438,0.0008,-0.1039,-0.1757,-0.0385,0.0012
+n134_exact,D vs C (Tobit),Tobit_C,Tobit_D,-0.0121,-0.0444,0.0123,0.3228,-0.0141,-0.0666,0.0217,0.4696
+n134_exact,D vs C (CoxPH),CoxPH_C,CoxPH_D,0.0117,-0.06,0.0872,0.8596,-0.0176,-0.1418,0.1008,0.7084
+n134_exact,D vs C (CoxGB),CoxGB_C,CoxGB_D,0.0391,-0.0236,0.0736,0.2504,0.0574,0.0017,0.1032,0.0436
+n134_exact,D vs C (naive bound Ridge),NaiveBoundRidge_C,NaiveBoundRidge_D,-0.0022,-0.0575,0.0549,0.9644,-0.0253,-0.1431,0.0809,0.666
+n134_exact,Tobit D vs raw R+ 4CV0,raw_Rplus_4CV0,Tobit_D,-0.1011,-0.2306,0.0097,0.0812,-0.1223,-0.3411,0.0642,0.2188
+n134_exact,CoxPH D vs raw R+ 4CV0,raw_Rplus_4CV0,CoxPH_D,0.0177,-0.1515,0.1477,0.99,0.0279,-0.2646,0.2612,0.99
+n134_exact,CoxGB D vs raw R+ 4CV0,raw_Rplus_4CV0,CoxGB_D,0.0779,-0.0973,0.1735,0.4364,0.1512,-0.1216,0.2971,0.2568
+n134_exact,Tobit D vs harmonic consensus,harmonic_rank_consensus,Tobit_D,-0.1452,-0.258,0.0041,0.0572,-0.1952,-0.3866,0.0292,0.0852
+n134_exact,CoxGB D vs harmonic consensus,harmonic_rank_consensus,CoxGB_D,0.0338,-0.118,0.1732,0.7724,0.0783,-0.1686,0.2575,0.5596
+n134_exact,harmonic consensus vs raw R+ 4CV0,raw_Rplus_4CV0,harmonic_rank_consensus,0.0441,-0.0854,0.1369,0.558,0.0729,-0.1146,0.2296,0.4948
+n134_exact,pEnz+Tobit shift D vs pEnz+mean shift,pEnz_plus_train_mean_shift,pEnz_plus_Tobit_shift_D,0.0029,-0.0027,0.0081,0.3696,0.0019,-0.0054,0.0058,0.5508
+n134_exact,pEnz+Tobit shift D vs pEnz+Tobit shift C,pEnz_plus_Tobit_shift_C,pEnz_plus_Tobit_shift_D,0.0004,-0.0022,0.0024,0.8608,0.0013,-0.0,0.0035,0.6552
+n134_exact,pEnz vs harmonic consensus,harmonic_rank_consensus,pEnz,0.1805,0.1041,0.2645,0.0,0.2418,0.1406,0.3468,0.0
+n134_exact,CoxGB D vs pEnz,pEnz,CoxGB_D,-0.1467,-0.2839,-0.0422,0.0024,-0.1634,-0.3922,-0.0109,0.0368

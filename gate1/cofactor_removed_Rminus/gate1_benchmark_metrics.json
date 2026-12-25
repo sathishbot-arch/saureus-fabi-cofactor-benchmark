@@ -1,0 +1,132 @@
+{
+  "overall_134": {
+    "vina_4CV0": {
+      "n": 134,
+      "n_active_MIC_le8": 94,
+      "rho_pIC50": 0.1641,
+      "p_pIC50": "5.81e-02",
+      "rho_pMIC": 0.1021,
+      "p_pMIC": "2.40e-01",
+      "BEDROC_20": 0.7147,
+      "EF_1pct": 0.0,
+      "EF_5pct": 1.018,
+      "EF_10pct": 1.222
+    },
+    "vina_4CV1": {
+      "n": 134,
+      "n_active_MIC_le8": 94,
+      "rho_pIC50": 0.1473,
+      "p_pIC50": "8.95e-02",
+      "rho_pMIC": 0.1942,
+      "p_pMIC": "2.45e-02",
+      "BEDROC_20": 0.9099,
+      "EF_1pct": 1.426,
+      "EF_5pct": 1.222,
+      "EF_10pct": 1.324
+    },
+    "vina_4D44": {
+      "n": 134,
+      "n_active_MIC_le8": 94,
+      "rho_pIC50": 0.1698,
+      "p_pIC50": "4.99e-02",
+      "rho_pMIC": 0.1419,
+      "p_pMIC": "1.02e-01",
+      "BEDROC_20": 0.9293,
+      "EF_1pct": 1.426,
+      "EF_5pct": 1.426,
+      "EF_10pct": 1.222
+    },
+    "vina_6YUR": {
+      "n": 134,
+      "n_active_MIC_le8": 94,
+      "rho_pIC50": 0.1245,
+      "p_pIC50": "1.52e-01",
+      "rho_pMIC": 0.1743,
+      "p_pMIC": "4.39e-02",
+      "BEDROC_20": 0.88,
+      "EF_1pct": 1.426,
+      "EF_5pct": 1.222,
+      "EF_10pct": 1.324
+    },
+    "ensemble_min_kcal_mol": {
+      "n": 134,
+      "n_active_MIC_le8": 94,
+      "rho_pIC50": 0.1757,
+      "p_pIC50": "4.23e-02",
+      "rho_pMIC": 0.1546,
+      "p_pMIC": "7.44e-02",
+      "BEDROC_20": 0.7608,
+      "EF_1pct": 0.713,
+      "EF_5pct": 1.018,
+      "EF_10pct": 1.222
+    },
+    "ensemble_mean_kcal_mol": {
+      "n": 134,
+      "n_active_MIC_le8": 94,
+      "rho_pIC50": 0.179,
+      "p_pIC50": "3.86e-02",
+      "rho_pMIC": 0.165,
+      "p_pMIC": "5.68e-02",
+      "BEDROC_20": 0.893,
+      "EF_1pct": 1.426,
+      "EF_5pct": 1.222,
+      "EF_10pct": 1.324
+    },
+    "ensemble_boltzmann_kcal_mol": {
+      "n": 134,
+      "n_active_MIC_le8": 94,
+      "rho_pIC50": 0.1758,
+      "p_pIC50": "4.22e-02",
+      "rho_pMIC": 0.1548,
+      "p_pMIC": "7.42e-02",
+      "BEDROC_20": 0.73,
+      "EF_1pct": 0.0,
+      "EF_5pct": 1.018,
+      "EF_10pct": 1.222
+    },
+    "ensemble_harmonic_rank": {
+      "n": 134,
+      "n_active_MIC_le8": 94,
+      "rho_pIC50": 0.1802,
+      "p_pIC50": "3.72e-02",
+      "rho_pMIC": 0.1619,
+      "p_pMIC": "6.16e-02",
+      "BEDROC_20": 0.9111,
+      "EF_1pct": 1.426,
+      "EF_5pct": 1.222,
+      "EF_10pct": 1.324
+    }
+  },
+  "scaffold_5fold": {
+    "vina_4CV0": {
+      "rho_pIC50_mean": 0.1795,
+      "rho_pIC50_sd": 0.3278,
+      "rho_pMIC_mean": 0.1511,
+      "rho_pMIC_sd": 0.1995,
+      "BEDROC20_mean": 0.6827,
+      "BEDROC20_sd": 0.2706,
+      "EF5_mean": 0.997,
+      "EF5_sd": 0.172
+    },
+    "ensemble_mean_kcal_mol": {
+      "rho_pIC50_mean": 0.2363,
+      "rho_pIC50_sd": 0.2452,
+      "rho_pMIC_mean": 0.2784,
+      "rho_pMIC_sd": 0.1929,
+      "BEDROC20_mean": 0.7469,
+      "BEDROC20_sd": 0.3093,
+      "EF5_mean": 1.134,
+      "EF5_sd": 0.138
+    },
+    "ensemble_boltzmann_kcal_mol": {
+      "rho_pIC50_mean": 0.1901,
+      "rho_pIC50_sd": 0.3267,
+      "rho_pMIC_mean": 0.2096,
+      "rho_pMIC_sd": 0.2038,
+      "BEDROC20_mean": 0.6936,
+      "BEDROC20_sd": 0.2535,
+      "EF5_mean": 0.997,
+      "EF5_sd": 0.172
+    }
+  }
+}

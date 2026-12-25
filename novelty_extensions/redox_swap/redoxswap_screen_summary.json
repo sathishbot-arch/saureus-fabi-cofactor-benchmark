@@ -1,0 +1,9 @@
+{
+ "n_pairs": 1134,
+ "n_nan_native": 0,
+ "n_nan_swap": 0,
+ "n_score_identical": 1134,
+ "max_abs_score_diff": 0.0,
+ "n_pose_files_identical": 1134,
+ "n_distance_identical": 1134
+}

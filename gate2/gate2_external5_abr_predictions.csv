@@ -1,0 +1,6 @@
+compound_id,compound_name,obs_atcc29213_pMIC,obs_23MR_pMIC,obs_atcc29213_MIC_ug_mL,pred_pMIC_ABR_ExtraTrees,pred_pMIC_ABR_RF,pred_pMIC_ABR_Ridge,pred_delta_pActivity_ET,pred_delta_pActivity_Ridge,ecfp4_Tmax_to_134,ecfp4_NN_in_134,in_applicability_domain_Tmax_ge_0p30,holo_boltzmann_kcal_mol,holo_mean_kcal_mol,holo_rank_boltzmann_of_189,holo_n_clashes_of_6,MW,cLogP,TPSA,Fsp3,Globularity,est_charge_pH74
+GDL05,Kaurenoic acid,3.47,3.17,101.5,5.298,5.394,1.789,-1.434,-3.948,0.1449,CHEMBL4204858,False,-8.762,-6.819,172,0,302.458,5.0401,37.3,0.85,0.6206,-1
+GDL09,Taxoquinone,3.21,3.21,203.1,4.941,5.191,3.724,-1.241,-2.497,0.1235,CHEMBL5523560,False,-9.908,-6.416,83,0,332.44,3.5001,74.6,0.7,0.7071,0
+GDL22,Botogenin,3.62,2.72,101.5,4.979,5.069,1.561,-1.221,-3.009,0.1151,CHEMBL524665,False,-10.49,-3.442,40,2,428.613,4.8929,55.76,0.8889,0.2899,0
+GDL25,Hecogenin acetate,2.16,2.16,3250.0,4.818,4.998,2.176,-1.236,-2.904,0.1212,CHEMBL4210008,False,-8.698,-4.192,173,1,472.666,5.5436,61.83,0.931,0.2595,0
+Chloramphenicol,Chloramphenicol (+C),4.66,4.66,7.0,5.251,4.916,4.014,-2.031,-2.291,0.1507,CHEMBL3623395,False,-8.498,-8.358,177,0,323.132,0.909,112.7,0.3636,0.3611,0

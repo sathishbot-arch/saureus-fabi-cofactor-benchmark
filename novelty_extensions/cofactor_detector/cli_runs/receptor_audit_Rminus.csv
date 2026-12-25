@@ -1,0 +1,7 @@
+file,status,flags,total_atoms,protein_atoms,n_cofactor_instances,cofactor_heavy_atoms,cofactor_total_atoms,unl_atoms
+4ALI_receptor_holo.pdbqt,FLAG,COFACTOR_MISSING,3926,3926,0,0,0,0
+4ALK_receptor_holo.pdbqt,FLAG,COFACTOR_MISSING,3924,3924,0,0,0,0
+4CV0_receptor_holo.pdbqt,FLAG,COFACTOR_MISSING,3926,3926,0,0,0,0
+4CV1_receptor_holo.pdbqt,FLAG,COFACTOR_MISSING,4051,4051,0,0,0,0
+4D44_receptor_holo.pdbqt,FLAG,COFACTOR_MISSING,3926,3926,0,0,0,0
+6YUR_receptor_holo.pdbqt,FLAG,COFACTOR_MISSING,3940,3940,0,0,0,0

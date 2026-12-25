@@ -1,0 +1,176 @@
+[
+  {
+    "file": "4ALI_receptor_true_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors_holo/4ALI_receptor_true_holo.pdbqt",
+    "total_atoms": 3981,
+    "protein_atoms": 3926,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 1,
+    "cofactor_instances": [
+      {
+        "resn": "NAP",
+        "chain": "A",
+        "resseq": "400",
+        "heavy": 48,
+        "hydrogens": 7,
+        "total": 55
+      }
+    ],
+    "cofactor_heavy_atoms": 48,
+    "cofactor_total_atoms": 55,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [],
+    "status": "PASS"
+  },
+  {
+    "file": "4ALK_receptor_true_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors_holo/4ALK_receptor_true_holo.pdbqt",
+    "total_atoms": 3979,
+    "protein_atoms": 3924,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 1,
+    "cofactor_instances": [
+      {
+        "resn": "NAP",
+        "chain": "A",
+        "resseq": "400",
+        "heavy": 48,
+        "hydrogens": 7,
+        "total": 55
+      }
+    ],
+    "cofactor_heavy_atoms": 48,
+    "cofactor_total_atoms": 55,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [],
+    "status": "PASS"
+  },
+  {
+    "file": "4CV0_receptor_true_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors_holo/4CV0_receptor_true_holo.pdbqt",
+    "total_atoms": 3981,
+    "protein_atoms": 3926,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 1,
+    "cofactor_instances": [
+      {
+        "resn": "NDP",
+        "chain": "A",
+        "resseq": "400",
+        "heavy": 48,
+        "hydrogens": 7,
+        "total": 55
+      }
+    ],
+    "cofactor_heavy_atoms": 48,
+    "cofactor_total_atoms": 55,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [],
+    "status": "PASS"
+  },
+  {
+    "file": "4CV1_receptor_true_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors_holo/4CV1_receptor_true_holo.pdbqt",
+    "total_atoms": 4106,
+    "protein_atoms": 4051,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 1,
+    "cofactor_instances": [
+      {
+        "resn": "NDP",
+        "chain": "A",
+        "resseq": "400",
+        "heavy": 48,
+        "hydrogens": 7,
+        "total": 55
+      }
+    ],
+    "cofactor_heavy_atoms": 48,
+    "cofactor_total_atoms": 55,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [],
+    "status": "PASS"
+  },
+  {
+    "file": "4D44_receptor_true_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors_holo/4D44_receptor_true_holo.pdbqt",
+    "total_atoms": 3981,
+    "protein_atoms": 3926,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 1,
+    "cofactor_instances": [
+      {
+        "resn": "NAP",
+        "chain": "A",
+        "resseq": "400",
+        "heavy": 48,
+        "hydrogens": 7,
+        "total": 55
+      }
+    ],
+    "cofactor_heavy_atoms": 48,
+    "cofactor_total_atoms": 55,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [],
+    "status": "PASS"
+  },
+  {
+    "file": "6YUR_receptor_true_holo.pdbqt",
+    "path": "/workspace/abr-fabi-q1/gate1_docking/inputs/receptors_holo/6YUR_receptor_true_holo.pdbqt",
+    "total_atoms": 3995,
+    "protein_atoms": 3940,
+    "cofactors_searched": [
+      "NAP",
+      "NDP",
+      "FAD",
+      "NAD"
+    ],
+    "n_cofactor_instances": 1,
+    "cofactor_instances": [
+      {
+        "resn": "NAP",
+        "chain": "A",
+        "resseq": "400",
+        "heavy": 48,
+        "hydrogens": 7,
+        "total": 55
+      }
+    ],
+    "cofactor_heavy_atoms": 48,
+    "cofactor_total_atoms": 55,
+    "unl_atoms": 0,
+    "unl_residues": 0,
+    "flags": [],
+    "status": "PASS"
+  }
+]

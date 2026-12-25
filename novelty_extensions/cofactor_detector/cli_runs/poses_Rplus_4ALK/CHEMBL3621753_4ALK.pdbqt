@@ -1,0 +1,40 @@
+MODEL 1
+REMARK VINA RESULT:    -8.390      0.000      0.000
+REMARK INTER + INTRA:         -10.303
+REMARK INTER:                 -10.352
+REMARK INTRA:                   0.049
+REMARK UNBOUND:                 0.049
+REMARK SMILES COCc1cc(=O)c(Oc2ccc(Cl)cc2)co1
+REMARK SMILES IDX 4 1 5 2 6 3 7 4 8 5 17 6 18 7 3 8 2 9 1 10 9 11 10 12 11 13
+REMARK SMILES IDX 16 14 12 15 15 16 13 17 14 18
+REMARK H PARENT
+ROOT
+ATOM      1  C   UNL     1     -16.497   4.056  27.902  1.00  0.00    +0.133 C 
+ATOM      2  C   UNL     1     -17.833   4.153  27.954  1.00  0.00    +0.101 C 
+ATOM      3  C   UNL     1     -18.664   3.055  27.422  1.00  0.00    +0.227 C 
+ATOM      4  O   UNL     1     -19.887   3.137  27.453  1.00  0.00    -0.285 OA
+ATOM      5  C   UNL     1     -17.949   1.875  26.867  1.00  0.00    +0.209 C 
+ATOM      6  C   UNL     1     -16.607   1.932  26.849  1.00  0.00    +0.246 C 
+ATOM      7  O   UNL     1     -15.848   2.969  27.335  1.00  0.00    -0.463 OA
+ENDROOT
+BRANCH   1   8
+ATOM      8  C   UNL     1     -15.584   5.141  28.405  1.00  0.00    +0.235 C 
+BRANCH   8   9
+ATOM      9  O   UNL     1     -16.278   6.386  28.470  1.00  0.00    -0.377 OA
+ATOM     10  C   UNL     1     -15.955   7.260  27.397  1.00  0.00    +0.195 C 
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+BRANCH   5  11
+ATOM     11  O   UNL     1     -18.726   0.849  26.348  1.00  0.00    -0.450 OA
+BRANCH  11  12
+ATOM     12  C   UNL     1     -18.093  -0.264  25.852  1.00  0.00    +0.127 A 
+ATOM     13  C   UNL     1     -17.400  -0.140  24.649  1.00  0.00    +0.048 A 
+ATOM     14  C   UNL     1     -18.198  -1.503  26.489  1.00  0.00    +0.048 A 
+ATOM     15  C   UNL     1     -16.768  -1.257  24.098  1.00  0.00    +0.024 A 
+ATOM     16  C   UNL     1     -17.566  -2.619  25.936  1.00  0.00    +0.024 A 
+ATOM     17  C   UNL     1     -16.851  -2.490  24.745  1.00  0.00    +0.041 A 
+ATOM     18 Cl   UNL     1     -16.072  -3.865  24.064  1.00  0.00    -0.084 Cl
+ENDBRANCH  11  12
+ENDBRANCH   5  11
+TORSDOF 4
+ENDMDL
